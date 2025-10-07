@@ -1,0 +1,160 @@
+Using device: cuda
+
+Loading trained model...
+
+Model loaded from: ./check_points/gaborwave_oscl_final_model.pth
+
+================================================================================
+PARAMETER COUNT PER LAYER
+================================================================================
+
+  Layer                                       Total Params       Trainable   % of Total
+--------------------------------------------------------------------------------
+  dss_net.features                                 962,304         962,304       88.84%
+  dss_net.embedding                                 98,688          98,688        9.11%
+  head.head                                         16,960          16,960        1.57%
+  arcface.weight                                     5,248           5,248        0.48%
+  tgramnet.conv_extrctor                           131,072               0        0.00%
+  tgramnet.conv_encoder                            149,334               0        0.00%
+  TFgramNet.pre_conv0                                  704               0        0.00%
+  TFgramNet.pre_bn0                                    128               0        0.00%
+  TFgramNet.pre_block1                              24,832               0        0.00%
+  TFgramNet.pre_block2                              74,240               0        0.00%
+  TFgramNet.pre_block3                              98,816               0        0.00%
+  TFgramNet.pre_block4                              39,424               0        0.00%
+  TFgramNet.bn0                                        128               0        0.00%
+  TFgramNet.conv_block1                             37,696               0        0.00%
+  TFgramNet.conv_block2                            221,696               0        0.00%
+  TFgramNet.conv_block3                            885,760               0        0.00%
+  TFgramNet.conv_block4                          3,540,992               0        0.00%
+  TFgramNet.conv_block5                         14,159,872               0        0.00%
+  TFgramNet.conv_block6                         56,631,296               0        0.00%
+  TFgramNet.fc1                                  4,196,352               0        0.00%
+  TFgramNet.fc_audioset                             84,009               0        0.00%
+--------------------------------------------------------------------------------
+  TOTAL                                         81,359,551       1,083,200      100.00%
+
+Loading dataset...
+class :41
+
+================================================================================
+GRADIENT MAGNITUDE ANALYSIS
+================================================================================
+Analyzing gradients:   0%|          | 0/50 [00:00<?, ?it/s]/workspace/workspace/OS-SCL/env/lib/python3.10/site-packages/torchaudio/_backend/utils.py:213: UserWarning: In 2.9, this function's implementation will be changed to use torchaudio.load_with_torchcodec` under the hood. Some parameters like ``normalize``, ``format``, ``buffer_size``, and ``backend`` will be ignored. We recommend that you port your code to rely directly on TorchCodec's decoder instead: https://docs.pytorch.org/torchcodec/stable/generated/torchcodec.decoders.AudioDecoder.html#torchcodec.decoders.AudioDecoder.
+  warnings.warn(
+/workspace/workspace/OS-SCL/env/lib/python3.10/site-packages/torchaudio/_backend/utils.py:213: UserWarning: In 2.9, this function's implementation will be changed to use torchaudio.load_with_torchcodec` under the hood. Some parameters like ``normalize``, ``format``, ``buffer_size``, and ``backend`` will be ignored. We recommend that you port your code to rely directly on TorchCodec's decoder instead: https://docs.pytorch.org/torchcodec/stable/generated/torchcodec.decoders.AudioDecoder.html#torchcodec.decoders.AudioDecoder.
+  warnings.warn(
+Analyzing gradients:   2%|▏         | 1/50 [00:01<01:09,  1.42s/it]Analyzing gradients:   4%|▍         | 2/50 [00:01<00:32,  1.50it/s]Analyzing gradients:   6%|▌         | 3/50 [00:01<00:20,  2.24it/s]Analyzing gradients:   8%|▊         | 4/50 [00:01<00:16,  2.76it/s]Analyzing gradients:  10%|█         | 5/50 [00:02<00:12,  3.53it/s]Analyzing gradients:  14%|█▍        | 7/50 [00:02<00:08,  5.37it/s]Analyzing gradients:  18%|█▊        | 9/50 [00:02<00:06,  6.70it/s]Analyzing gradients:  22%|██▏       | 11/50 [00:02<00:05,  7.09it/s]Analyzing gradients:  24%|██▍       | 12/50 [00:02<00:05,  7.07it/s]Analyzing gradients:  26%|██▌       | 13/50 [00:03<00:05,  7.05it/s]Analyzing gradients:  28%|██▊       | 14/50 [00:03<00:04,  7.27it/s]Analyzing gradients:  30%|███       | 15/50 [00:03<00:04,  7.21it/s]Analyzing gradients:  32%|███▏      | 16/50 [00:03<00:04,  7.27it/s]Analyzing gradients:  34%|███▍      | 17/50 [00:03<00:04,  6.62it/s]Analyzing gradients:  36%|███▌      | 18/50 [00:03<00:04,  6.72it/s]Analyzing gradients:  38%|███▊      | 19/50 [00:03<00:04,  6.74it/s]Analyzing gradients:  40%|████      | 20/50 [00:04<00:05,  5.76it/s]Analyzing gradients:  42%|████▏     | 21/50 [00:04<00:05,  5.23it/s]Analyzing gradients:  44%|████▍     | 22/50 [00:04<00:05,  5.31it/s]Analyzing gradients:  48%|████▊     | 24/50 [00:04<00:03,  6.81it/s]Analyzing gradients:  50%|█████     | 25/50 [00:04<00:03,  7.26it/s]Analyzing gradients:  54%|█████▍    | 27/50 [00:05<00:02,  8.44it/s]Analyzing gradients:  56%|█████▌    | 28/50 [00:05<00:02,  8.28it/s]Analyzing gradients:  58%|█████▊    | 29/50 [00:05<00:02,  7.89it/s]Analyzing gradients:  60%|██████    | 30/50 [00:05<00:02,  7.13it/s]Analyzing gradients:  62%|██████▏   | 31/50 [00:05<00:02,  6.73it/s]Analyzing gradients:  64%|██████▍   | 32/50 [00:05<00:03,  5.86it/s]Analyzing gradients:  66%|██████▌   | 33/50 [00:06<00:02,  6.15it/s]Analyzing gradients:  68%|██████▊   | 34/50 [00:06<00:02,  6.37it/s]Analyzing gradients:  70%|███████   | 35/50 [00:06<00:02,  5.83it/s]Analyzing gradients:  72%|███████▏  | 36/50 [00:06<00:02,  5.34it/s]Analyzing gradients:  74%|███████▍  | 37/50 [00:06<00:02,  5.08it/s]Analyzing gradients:  76%|███████▌  | 38/50 [00:06<00:02,  5.86it/s]Analyzing gradients:  80%|████████  | 40/50 [00:07<00:01,  6.83it/s]Analyzing gradients:  82%|████████▏ | 41/50 [00:07<00:01,  6.98it/s]Analyzing gradients:  86%|████████▌ | 43/50 [00:07<00:00,  7.27it/s]Analyzing gradients:  88%|████████▊ | 44/50 [00:07<00:00,  6.66it/s]Analyzing gradients:  90%|█████████ | 45/50 [00:07<00:00,  5.95it/s]Analyzing gradients:  94%|█████████▍| 47/50 [00:08<00:00,  6.61it/s]Analyzing gradients:  96%|█████████▌| 48/50 [00:08<00:00,  5.87it/s]Analyzing gradients:  98%|█████████▊| 49/50 [00:08<00:00,  5.40it/s]Analyzing gradients: 100%|██████████| 50/50 [00:08<00:00,  5.68it/s]Analyzing gradients: 100%|██████████| 50/50 [00:09<00:00,  5.54it/s]
+
+Gradient Magnitude per Layer (higher = more learning):
+--------------------------------------------------------------------------------
+  dss_net.embedding                       :   103.518221
+  head.head                               :    69.478156
+  dss_net.features                        :    66.446856
+  arcface.weight                          :     3.947990
+
+================================================================================
+WEIGHT SENSITIVITY ANALYSIS (Frobenius Norm)
+================================================================================
+
+Weight Magnitude per Layer (higher = more capacity):
+--------------------------------------------------------------------------------
+  Layer                                     Frobenius Norm      Num Params      Norm/Param
+--------------------------------------------------------------------------------
+  dss_net.features                                 90.1052         962,304        0.000094
+  head.head                                        29.5101          16,960        0.001740
+  dss_net.embedding                                15.3339          98,688        0.000155
+  arcface.weight                                    6.3634           5,248        0.001213
+
+================================================================================
+ACTIVATION VARIANCE ANALYSIS
+================================================================================
+Analyzing activations:   0%|          | 0/50 [00:00<?, ?it/s]/workspace/workspace/OS-SCL/env/lib/python3.10/site-packages/torchaudio/_backend/utils.py:213: UserWarning: In 2.9, this function's implementation will be changed to use torchaudio.load_with_torchcodec` under the hood. Some parameters like ``normalize``, ``format``, ``buffer_size``, and ``backend`` will be ignored. We recommend that you port your code to rely directly on TorchCodec's decoder instead: https://docs.pytorch.org/torchcodec/stable/generated/torchcodec.decoders.AudioDecoder.html#torchcodec.decoders.AudioDecoder.
+  warnings.warn(
+/workspace/workspace/OS-SCL/env/lib/python3.10/site-packages/torchaudio/_backend/utils.py:213: UserWarning: In 2.9, this function's implementation will be changed to use torchaudio.load_with_torchcodec` under the hood. Some parameters like ``normalize``, ``format``, ``buffer_size``, and ``backend`` will be ignored. We recommend that you port your code to rely directly on TorchCodec's decoder instead: https://docs.pytorch.org/torchcodec/stable/generated/torchcodec.decoders.AudioDecoder.html#torchcodec.decoders.AudioDecoder.
+  warnings.warn(
+Analyzing activations:   2%|▏         | 1/50 [00:00<00:10,  4.78it/s]Analyzing activations:   6%|▌         | 3/50 [00:00<00:05,  8.73it/s]Analyzing activations:  10%|█         | 5/50 [00:00<00:04, 11.21it/s]Analyzing activations:  14%|█▍        | 7/50 [00:00<00:04, 10.33it/s]Analyzing activations:  18%|█▊        | 9/50 [00:00<00:04,  9.88it/s]Analyzing activations:  22%|██▏       | 11/50 [00:01<00:03, 11.41it/s]Analyzing activations:  28%|██▊       | 14/50 [00:01<00:02, 12.62it/s]Analyzing activations:  32%|███▏      | 16/50 [00:01<00:02, 11.40it/s]Analyzing activations:  36%|███▌      | 18/50 [00:01<00:02, 11.29it/s]Analyzing activations:  40%|████      | 20/50 [00:01<00:02, 10.94it/s]Analyzing activations:  44%|████▍     | 22/50 [00:01<00:02, 11.72it/s]Analyzing activations:  48%|████▊     | 24/50 [00:02<00:02, 12.40it/s]Analyzing activations:  52%|█████▏    | 26/50 [00:02<00:02, 11.75it/s]Analyzing activations:  56%|█████▌    | 28/50 [00:02<00:01, 11.32it/s]Analyzing activations:  60%|██████    | 30/50 [00:02<00:01, 12.16it/s]Analyzing activations:  66%|██████▌   | 33/50 [00:02<00:01, 14.36it/s]Analyzing activations:  70%|███████   | 35/50 [00:02<00:01, 14.66it/s]Analyzing activations:  74%|███████▍  | 37/50 [00:03<00:00, 13.82it/s]Analyzing activations:  78%|███████▊  | 39/50 [00:03<00:00, 12.90it/s]Analyzing activations:  82%|████████▏ | 41/50 [00:03<00:00, 13.29it/s]Analyzing activations:  86%|████████▌ | 43/50 [00:03<00:00, 14.67it/s]Analyzing activations:  90%|█████████ | 45/50 [00:03<00:00, 12.96it/s]Analyzing activations:  94%|█████████▍| 47/50 [00:03<00:00, 11.52it/s]Analyzing activations:  98%|█████████▊| 49/50 [00:04<00:00, 11.45it/s]Analyzing activations: 100%|██████████| 50/50 [00:04<00:00, 11.37it/s]
+
+Activation Variance per Layer (higher = more information):
+--------------------------------------------------------------------------------
+  dss_net.features.0                      :    22.836057
+  dss_net.features.15                     :     6.198361
+  dss_net.features.10                     :     0.719963
+  dss_net.features.5                      :     0.678180
+  dss_net.features.1                      :     0.573911
+  dss_net.features.16                     :     0.523249
+  dss_net.features.6                      :     0.507688
+  dss_net.features.11                     :     0.459544
+  head.head.3                             :     0.443708
+  dss_net.embedding.1                     :     0.014746
+  dss_net.embedding.4                     :     0.001367
+  head.head.0                             :     0.001117
+
+================================================================================
+FISHER INFORMATION ANALYSIS
+================================================================================
+Computing Fisher:   0%|          | 0/50 [00:00<?, ?it/s]/workspace/workspace/OS-SCL/env/lib/python3.10/site-packages/torchaudio/_backend/utils.py:213: UserWarning: In 2.9, this function's implementation will be changed to use torchaudio.load_with_torchcodec` under the hood. Some parameters like ``normalize``, ``format``, ``buffer_size``, and ``backend`` will be ignored. We recommend that you port your code to rely directly on TorchCodec's decoder instead: https://docs.pytorch.org/torchcodec/stable/generated/torchcodec.decoders.AudioDecoder.html#torchcodec.decoders.AudioDecoder.
+  warnings.warn(
+/workspace/workspace/OS-SCL/env/lib/python3.10/site-packages/torchaudio/_backend/utils.py:213: UserWarning: In 2.9, this function's implementation will be changed to use torchaudio.load_with_torchcodec` under the hood. Some parameters like ``normalize``, ``format``, ``buffer_size``, and ``backend`` will be ignored. We recommend that you port your code to rely directly on TorchCodec's decoder instead: https://docs.pytorch.org/torchcodec/stable/generated/torchcodec.decoders.AudioDecoder.html#torchcodec.decoders.AudioDecoder.
+  warnings.warn(
+Computing Fisher:   2%|▏         | 1/50 [00:00<00:10,  4.52it/s]Computing Fisher:   6%|▌         | 3/50 [00:00<00:05,  8.56it/s]Computing Fisher:  10%|█         | 5/50 [00:00<00:04, 10.21it/s]Computing Fisher:  16%|█▌        | 8/50 [00:00<00:02, 14.82it/s]Computing Fisher:  20%|██        | 10/50 [00:00<00:02, 15.58it/s]Computing Fisher:  24%|██▍       | 12/50 [00:00<00:02, 15.39it/s]Computing Fisher:  28%|██▊       | 14/50 [00:01<00:02, 15.47it/s]Computing Fisher:  32%|███▏      | 16/50 [00:01<00:02, 15.69it/s]Computing Fisher:  36%|███▌      | 18/50 [00:01<00:02, 15.34it/s]Computing Fisher:  40%|████      | 20/50 [00:01<00:01, 15.18it/s]Computing Fisher:  44%|████▍     | 22/50 [00:01<00:01, 15.17it/s]Computing Fisher:  48%|████▊     | 24/50 [00:01<00:01, 14.43it/s]Computing Fisher:  52%|█████▏    | 26/50 [00:01<00:01, 13.56it/s]Computing Fisher:  56%|█████▌    | 28/50 [00:02<00:01, 13.67it/s]Computing Fisher:  60%|██████    | 30/50 [00:02<00:01, 12.66it/s]Computing Fisher:  64%|██████▍   | 32/50 [00:02<00:01, 12.38it/s]Computing Fisher:  68%|██████▊   | 34/50 [00:02<00:01, 12.99it/s]Computing Fisher:  72%|███████▏  | 36/50 [00:02<00:01, 13.50it/s]Computing Fisher:  76%|███████▌  | 38/50 [00:02<00:00, 13.74it/s]Computing Fisher:  80%|████████  | 40/50 [00:02<00:00, 12.78it/s]Computing Fisher:  84%|████████▍ | 42/50 [00:03<00:00, 11.91it/s]Computing Fisher:  88%|████████▊ | 44/50 [00:03<00:00, 11.41it/s]Computing Fisher:  92%|█████████▏| 46/50 [00:03<00:00, 11.23it/s]Computing Fisher:  98%|█████████▊| 49/50 [00:03<00:00, 13.35it/s]Computing Fisher: 100%|██████████| 50/50 [00:03<00:00, 12.67it/s]
+
+Fisher Information per Layer (higher = more sensitive to loss):
+--------------------------------------------------------------------------------
+  head.head                               :  1950.868000
+  dss_net.embedding                       :  1613.837749
+  dss_net.features                        :   396.110203
+  arcface.weight                          :     8.069851
+
+================================================================================
+COMBINED IMPORTANCE RANKING
+================================================================================
+
+Normalizing and combining all metrics...
+
+  Layer                                     Combined Score   Trainable Params
+--------------------------------------------------------------------------------
+  dss_net.embedding                                 0.7520             98,688
+  head.head                                         0.7185             16,960
+  dss_net.features                                  0.5310            962,304
+  arcface.weight                                    0.0000              5,248
+
+================================================================================
+RECOMMENDATION FOR PARAMETER SCALING
+================================================================================
+
+Top 5 Most Important Layers:
+
+1. dss_net.embedding
+   Combined Importance Score: 0.7520
+   Current Trainable Params: 98,688
+   Gradient Contribution: 1.0000
+   Fisher Information: 0.8265
+   Weight Magnitude: 0.1071
+
+2. head.head
+   Combined Importance Score: 0.7185
+   Current Trainable Params: 16,960
+   Gradient Contribution: 0.6581
+   Fisher Information: 1.0000
+   Weight Magnitude: 0.2764
+
+3. dss_net.features
+   Combined Importance Score: 0.5310
+   Current Trainable Params: 962,304
+   Gradient Contribution: 0.6277
+   Fisher Information: 0.1997
+   Weight Magnitude: 1.0000
+
+4. arcface.weight
+   Combined Importance Score: 0.0000
+   Current Trainable Params: 5,248
+   Gradient Contribution: 0.0000
+   Fisher Information: 0.0000
+   Weight Magnitude: 0.0000
+
+================================================================================
+✅ RECOMMENDATION: Scale 'dss_net.embedding' first
+   This layer has the highest combined importance score (0.7520)
+   and will likely benefit most from increased capacity.
+================================================================================

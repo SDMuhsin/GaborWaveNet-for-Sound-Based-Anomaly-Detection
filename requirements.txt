@@ -1,0 +1,11 @@
+torch
+torchaudio
+numpy
+pyyaml
+tqdm
+scikit-learn
+pandas
+torchlibrosa
+nnAudio
+PyWavelets
+librosa

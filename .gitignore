@@ -1,0 +1,11 @@
+.cache
+cache
+env
+data
+results
+logs
+Preparation
+**pycache**
+check_points
+LLM_CONTEXT.md
+llmdocs
